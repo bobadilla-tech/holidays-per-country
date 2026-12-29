@@ -28,7 +28,7 @@ events) and country-specific rules.
 
 ## 🔱 Built for Requiems API
 
-This library was specifically built to power the **Time APIs** at [**Requiems**](https://requiems.xyz/en/categories/places), a production-ready API platform serving developers worldwide.
+This library was specifically built to power the **Time APIs** at [**Requiems**](https://requiemsapi.com/en/categories/places), a production-ready API platform serving developers worldwide.
 
 **Most Popular Time APIs:**
 
@@ -38,7 +38,7 @@ This library was specifically built to power the **Time APIs** at [**Requiems**]
 - **Timezone Operations** - Convert and manage times across global zones
 - **Date Math** - Add/subtract business days respecting holidays
 
-...and many more time utilities. [**Browse all Time APIs →**](https://requiems.xyz/apis?category=time)
+...and many more time utilities. [**Browse all Time APIs →**](https://requiemsapi.com/en/apis?category=time)
 
 **Why Requiems?** Skip the infrastructure headache. Get this battle-tested holiday data through a simple REST API with global CDN, authentication, rate limiting, and 99.9% uptime, or use this Go library directly for zero-dependency integration.
 
